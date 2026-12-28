@@ -2,7 +2,7 @@
 	"name": "phpstan/issue-bot",
     "require": {
 		"php": "^8.3",
-		"guzzlehttp/guzzle": "^7.5",
+		"guzzlehttp/guzzle": "^8.9",
 		"knplabs/github-api": "^3.9",
 		"league/commonmark": "^2.3",
 		"nette/neon": "^3.3",
